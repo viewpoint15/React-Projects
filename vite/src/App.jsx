@@ -1,9 +1,9 @@
 import './App.css'
 import Avatar from './Avatar.jsx'
+import CSS from './CSS.jsx'
 import TodoList1 from './FormatDate.jsx'
 import Gallery from './Gallery.jsx'
 import TodoList from './TodoList.jsx'
-import Gallery1 from './demo/Props.jsx'
 
 
 export default function App(){
@@ -13,7 +13,7 @@ export default function App(){
     <TodoList/>
     <Avatar/>
     <TodoList1/>
-    <Gallery1/>
+    <CSS/>
     </>
   )
 }
