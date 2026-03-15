@@ -8,7 +8,7 @@
 //     )
 // }
 
-// ! Using Props Function
+// ! Using the Props Function
 function Welcome({ text }) {
     return <h1 style={{ color: "red" }}>{text.greeting}</h1>;
   }
